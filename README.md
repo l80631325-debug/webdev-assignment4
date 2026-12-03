@@ -1,8 +1,7 @@
 # Web Dev I Lab — Assignment 4
 ## Prompt Quizzer – A Quiz Game
 
-**Student:** Umesh Garg  
-**Email:** gargu053@gmail.com
+Lakshmi 
 
 ### Project files
 - `quiz.js` — JavaScript quiz game.
